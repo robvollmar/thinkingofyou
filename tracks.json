@@ -1,0 +1,205 @@
+[
+  {
+    "id": "1-01",
+    "file": "audio/1-01 Intro - Manège.mp3",
+    "artist": "Lasry-Bachet",
+    "title": "Intro - Manège",
+    "duration": 121.26
+  },
+  {
+    "id": "1-02",
+    "file": "audio/1-02 Song of A Sinner.mp3",
+    "artist": "Top Drawer",
+    "title": "Song of A Sinner",
+    "duration": 526.11
+  },
+  {
+    "id": "1-03",
+    "file": "audio/1-03 Small Axe.mp3",
+    "artist": "The Wailers",
+    "title": "Small Axe",
+    "duration": 242.21
+  },
+  {
+    "id": "1-04",
+    "file": "audio/1-04 Nautilus.mp3",
+    "artist": "Bob James",
+    "title": "Nautilus",
+    "duration": 306.86
+  },
+  {
+    "id": "1-05",
+    "file": "audio/1-05 Love Is the Drug.mp3",
+    "artist": "Roxy Music",
+    "title": "Love Is the Drug",
+    "duration": 251.09
+  },
+  {
+    "id": "1-06",
+    "file": "audio/1-06 The Royal Scam.mp3",
+    "artist": "Steely Dan",
+    "title": "The Royal Scam",
+    "duration": 390.74
+  },
+  {
+    "id": "1-07",
+    "file": "audio/1-07 Daylight.mp3",
+    "artist": "RAMP",
+    "title": "Daylight",
+    "duration": 252.37
+  },
+  {
+    "id": "1-08",
+    "file": "audio/1-08 Wuthering Heights.mp3",
+    "artist": "Kate Bush",
+    "title": "Wuthering Heights",
+    "duration": 270.11
+  },
+  {
+    "id": "1-09",
+    "file": "audio/1-09 Silly Games.mp3",
+    "artist": "Janet Kay",
+    "title": "Silly Games",
+    "duration": 388.05
+  },
+  {
+    "id": "1-10",
+    "file": "audio/1-10 Geno.mp3",
+    "artist": "Dexys Midnight Runners",
+    "title": "Geno",
+    "duration": 207.33
+  },
+  {
+    "id": "1-11",
+    "file": "audio/1-11 Ghost Town.mp3",
+    "artist": "The Specials",
+    "title": "Ghost Town",
+    "duration": 363.1
+  },
+  {
+    "id": "1-12",
+    "file": "audio/1-12 Bam Bam.mp3",
+    "artist": "Sister Nancy",
+    "title": "Bam Bam",
+    "duration": 196.62
+  },
+  {
+    "id": "1-13",
+    "file": "audio/1-13 The Sun Goes Down (Living It Up).mp3",
+    "artist": "Level 42",
+    "title": "The Sun Goes Down (Living It Up)",
+    "duration": 257.8
+  },
+  {
+    "id": "1-14",
+    "file": "audio/1-14 World A Music.mp3",
+    "artist": "Ini Kamoze",
+    "title": "World A Music",
+    "duration": 336.17
+  },
+  {
+    "id": "1-15",
+    "file": "audio/1-15 The captain of her heart.mp3",
+    "artist": "Double",
+    "title": "The captain of her heart",
+    "duration": 274.7
+  },
+  {
+    "id": "1-16",
+    "file": "audio/1-16 Candy.mp3",
+    "artist": "Cameo",
+    "title": "Candy",
+    "duration": 340.06
+  },
+  {
+    "id": "1-17",
+    "file": "audio/1-17 Strings Of Life.mp3",
+    "artist": "Rhythm Is Rhythm",
+    "title": "Strings Of Life",
+    "duration": 459.26
+  },
+  {
+    "id": "1-18",
+    "file": "audio/1-18 Never No More Lonely.mp3",
+    "artist": "Fingers Inc.",
+    "title": "Never No More Lonely",
+    "duration": 330.87
+  },
+  {
+    "id": "1-19",
+    "file": "audio/1-19 Ford Trax.mp3",
+    "artist": "Baby Ford",
+    "title": "Ford Trax",
+    "duration": 299.31
+  },
+  {
+    "id": "1-20",
+    "file": "audio/1-20 Free.mp3",
+    "artist": "The Moody Boys",
+    "title": "Free",
+    "duration": 322.04
+  },
+  {
+    "id": "1-21",
+    "file": "audio/1-21 We Are I.E..mp3",
+    "artist": "Lenny Dee Ice",
+    "title": "We Are I.E.",
+    "duration": 440.4
+  },
+  {
+    "id": "1-22",
+    "file": "audio/1-22 New Orleans Instrumental No. 1.mp3",
+    "artist": "R.E.M.",
+    "title": "New Orleans Instrumental No. 1",
+    "duration": 135.71
+  },
+  {
+    "id": "1-23",
+    "file": "audio/1-23 Music.mp3",
+    "artist": "LTJ Bukem",
+    "title": "Music",
+    "duration": 529.11
+  },
+  {
+    "id": "1-24",
+    "file": "audio/1-24 2000.mp3",
+    "artist": "RPM",
+    "title": "2000",
+    "duration": 380.0
+  },
+  {
+    "id": "1-25",
+    "file": "audio/1-25 I Could Just Die.mp3",
+    "artist": "Earthling",
+    "title": "I Could Just Die",
+    "duration": 300.38
+  },
+  {
+    "id": "1-26",
+    "file": "audio/1-26 Dig Deeper.mp3",
+    "artist": "The Sentinel (AKA Photek)",
+    "title": "Dig Deeper",
+    "duration": 412.55
+  },
+  {
+    "id": "1-27",
+    "file": "audio/1-27 Hot Stuff.mp3",
+    "artist": "Roni Size & Reprazent",
+    "title": "Hot Stuff",
+    "duration": 391.44
+  },
+  {
+    "id": "1-28",
+    "file": "audio/1-28 Respiration (Feat. Common).mp3",
+    "artist": "Black Star",
+    "title": "Respiration (Feat. Common)",
+    "duration": 365.09
+  },
+  {
+    "id": "1-29",
+    "file": "audio/1-29 Umi Says.mp3",
+    "artist": "Mos Def",
+    "title": "Umi Says",
+    "duration": 308.06
+  }
+]

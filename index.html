@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thinking of You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="visualizer" aria-hidden="true"></canvas>
+  <header class="player-bar" aria-label="Audio controls">
+    <div class="player-inner">
+      <div class="now-playing">
+        <span id="np-title" class="np-title">Select a track</span>
+        <span id="np-artist" class="np-artist">—</span>
+      </div>
+
+      <div class="controls">
+        <button id="btn-prev" class="ctrl-btn" title="Previous (P)" aria-label="Previous track">prev</button>
+        <button id="btn-play" class="ctrl-btn ctrl-play" title="Play / Pause (Space)" aria-label="Play or pause">play</button>
+        <button id="btn-next" class="ctrl-btn" title="Next (N)" aria-label="Next track">next</button>
+        <button id="btn-shuffle" class="ctrl-btn" title="Shuffle (S)" aria-pressed="false" aria-label="Toggle shuffle">shuffle</button>
+        <div class="volume-wrap">
+          <button id="btn-mute" class="ctrl-btn" title="Mute (M)" aria-pressed="false" aria-label="Mute or unmute">vol</button>
+          <input id="volume-bar" type="range" min="0" max="1" step="0.02" value="1" aria-label="Volume">
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <span id="time-current" class="time">0:00</span>
+        <input id="seek-bar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+        <span id="time-total" class="time">0:00</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="list-header">
+      <h1>Thinking of You</h1>
+      <span id="track-count" class="track-count"></span>
+    </div>
+    <ol id="tracklist" class="tracklist"></ol>
+  </main>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
